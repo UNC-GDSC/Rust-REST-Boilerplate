@@ -1,0 +1,3 @@
+# Cargo configuration for SQLx
+[env]
+DATABASE_URL = "postgresql://postgres:postgres@localhost:5432/rust_api"

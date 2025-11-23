@@ -1,0 +1,17 @@
+[server]
+host = "0.0.0.0"
+port = 8080
+request_timeout_seconds = 30
+
+[database]
+url = "postgresql://postgres:postgres@localhost:5432/rust_api"
+max_connections = 10
+min_connections = 2
+connection_timeout_seconds = 30
+
+[jwt]
+secret = "your-secret-key-change-in-production"
+expiration_hours = 24
+
+[cors]
+allowed_origins = ["*"]
